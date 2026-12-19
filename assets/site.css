@@ -1,0 +1,171 @@
+/* White Way V6 — l'enseigne : panneau encre, lettres cyan. En-tête plein encre ; moitié gauche du héros = le panneau, photo intacte à droite.
+   Une seule couleur d'action (cyan), sections sur la neige, Sofia Sans Condensed + Sofia Sans. */
+html,body{overflow-x:hidden;max-width:100%}
+.skin-ww{--cy:#3ebcf6;--cy-d:#1fa8ea;--blue:#1e63a8;background:var(--cream)}
+.skin-ww h1,.skin-ww h2,.skin-ww h3{font-stretch:normal;text-wrap:balance}
+.skin-ww p,.skin-ww dt{text-wrap:pretty}
+.skin-ww h1{font-weight:800;font-size:clamp(2.55rem,4.7vw,4.6rem);line-height:.96;letter-spacing:-.012em;margin:0 0 .45em}
+.skin-ww h1 .cy{color:var(--cy)}
+.skin-ww h2{font-weight:800;font-size:clamp(2.15rem,3.6vw,3.25rem);line-height:1;letter-spacing:-.01em;margin:0 0 .5em}
+.skin-ww h3{font-weight:700;font-size:1.32rem;line-height:1.15;letter-spacing:0}
+.skin-ww .eyebrow{font:700 13px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:22px}
+.skin-ww .lead{color:var(--muted);font-size:clamp(1.08rem,1.35vw,1.22rem);line-height:1.55}
+.skin-ww .section{padding:96px 0}
+.skin-ww .section.ruled{border-top:1px solid var(--line)}
+.skin-ww .head2{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 32px;margin-bottom:44px}
+.skin-ww .head2 h2{margin:0}
+.skin-ww .meta{margin:0;font:600 14px/1.3 var(--sans);letter-spacing:.04em;color:var(--muted)}
+.skin-ww .cr{display:block;margin-top:10px;font:400 12px/1.4 var(--sans);color:var(--muted)}
+.skin-ww .cr a{color:inherit;text-decoration:none}
+.skin-ww .cr a:hover{text-decoration:underline}
+
+/* en-tête : plein encre, comme le panneau de l'enseigne, sur toutes les pages et à tout moment */
+.skin-ww .site-header,.skin-ww .site-header.solid{background:var(--ink);color:#fff;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.skin-ww .brand{gap:12px;font:800 1.34rem/1 var(--serif);letter-spacing:.07em}
+.skin-ww .site-header .brand,.skin-ww .site-footer .brand{color:var(--cy)}
+.skin-ww .brand .mk{width:46px;height:31px;flex:none}
+.skin-ww .menu>li>a{font-weight:600}
+.skin-ww .menu>li>a:hover{background:rgba(255,255,255,.1)}
+.skin-ww .nav>nav{margin-left:auto}
+.skin-ww .nav-cta{margin-left:14px}
+.skin-ww .lang{color:inherit;text-decoration:none;font:700 13px/1 var(--sans);letter-spacing:.1em;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px;border:1.5px solid rgba(255,255,255,.35)}
+.skin-ww .burger{width:44px;height:44px;border-radius:8px;border-color:rgba(255,255,255,.35)}
+.skin-ww .lang:hover{border-color:currentColor}
+.skin-ww.nav-open .site-header{color:#fff;background:transparent;box-shadow:none}
+.skin-ww .mobile-nav h3{color:var(--cy)}
+
+/* boutons : cyan de l'enseigne, texte encre ; contour encre (blanc sur le panneau) */
+.skin-ww .btn{border-radius:8px;font-weight:700;letter-spacing:.01em}
+.skin-ww .btn svg{width:19px;height:19px}
+.skin-ww .btn-cy,.skin-ww .nav-cta .btn-primary,.skin-ww .sticky-book .btn-primary{background:var(--cy);border-color:var(--cy);color:var(--ink)}
+.skin-ww .btn-cy:hover,.skin-ww .nav-cta .btn-primary:hover,.skin-ww .sticky-book .btn-primary:hover{background:var(--cy-d);border-color:var(--cy-d);color:var(--ink)}
+.skin-ww .btn-ln{background:transparent;border-color:rgba(13,21,29,.3);color:var(--ink)}
+.skin-ww .btn-ln:hover{border-color:var(--ink);background:rgba(13,21,29,.04);color:var(--ink)}
+.skin-ww .mobile-nav .btn-ln{color:#fff;border-color:rgba(255,255,255,.45)}
+.skin-ww .link-arrow{color:var(--ink);font-weight:700}
+.skin-ww .link-arrow svg{color:var(--blue)}
+
+/* héros : moitié gauche = le panneau encre de l'enseigne, photo intacte à droite (aucun voile) */
+.skin-ww .hero.hx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;min-height:100svh;padding-top:76px;background:var(--ink);color:#fff}
+.skin-ww .hero.hx::after{display:none}
+.skin-ww .hx-text{display:flex;flex-direction:column;justify-content:center;padding:56px clamp(32px,3vw,48px) 72px max(var(--gut),calc((100vw - var(--wrap))/2 + var(--gut)))}
+.skin-ww .hx-text .eyebrow{color:var(--cy)}
+.skin-ww .hx-text h1{color:#fff;text-shadow:none;font-size:clamp(2.6rem,5.2vw,5rem);max-width:11.5em}
+.skin-ww .hx-text .lead{color:rgba(255,255,255,.74);text-shadow:none;max-width:34ch;margin:0 0 32px;text-wrap:balance}
+.skin-ww .hx-text .btn-row{gap:12px}
+.skin-ww .hx-text .btn-ln{color:#fff;border-color:rgba(255,255,255,.42)}
+.skin-ww .hx-text .btn-ln:hover{color:#fff;border-color:#fff;background:rgba(255,255,255,.06)}
+.skin-ww .hx-photo{position:relative;margin:0;overflow:hidden;background:#cfe0ef}
+.skin-ww .hx-photo picture{position:absolute;inset:0}
+.skin-ww .hx-photo img{width:100%;height:100%;object-fit:cover}
+
+/* prix : un seul bloc typographique, filets fins, gros chiffres condensés */
+.skin-ww .ptab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(28px,4vw,60px)}
+.skin-ww .pgrp h3{font:700 13px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);padding:16px 0 14px;border-top:2px solid var(--ink);margin:0}
+.skin-ww .plines{margin:0}
+.skin-ww .plines .row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.skin-ww .plines dt{font:500 17px/1.3 var(--sans);color:var(--ink)}
+.skin-ww .plines .row.main dt{font-weight:700}
+.skin-ww .plines dt small{display:block;color:var(--muted);font-size:14.5px;font-weight:400;margin-top:4px}
+.skin-ww .plines dd{margin:0;font:800 2.35rem/1 var(--serif);font-variant-numeric:tabular-nums lining-nums;white-space:nowrap;color:var(--ink)}
+.skin-ww .plines dd span{font:500 14px/1 var(--sans);color:var(--muted);margin-right:7px;letter-spacing:.02em}
+.skin-ww .plines dd.ask{font:500 15px/1.3 var(--sans);color:var(--muted)}
+.skin-ww .pnote{margin:30px 0 0;color:var(--muted);font-size:16px;max-width:72ch}
+.skin-ww .pnote a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--cy)}
+
+/* bande photo plein cadre, sans voile : l'arête et la vallée, pas le ciel */
+.skin-ww .band{position:relative;margin:0;height:clamp(240px,28vw,420px);overflow:hidden;background:#cfe0ef}
+.skin-ww .band picture,.skin-ww .band img{display:block;width:100%;height:100%}
+.skin-ww .band img{object-fit:cover;object-position:50% 72%}
+
+/* atelier (accueil) et prix de la page ski-service */
+.skin-ww .duo{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.skin-ww .duo figure{margin:0}
+.skin-ww .duo figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.skin-ww .duo .lead{margin:0 0 8px;max-width:40ch;text-wrap:balance}
+.skin-ww .duo .plines{margin:26px 0 14px}
+.skin-ww .duo .plines .row:last-child{border-bottom:1px solid var(--line)}
+.skin-ww .duo .meta{margin:0 0 26px}
+.skin-ww #price .duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.skin-ww #price .why3{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:26px}
+
+/* зал : leurs photos en mosaïque, légendes dessous */
+.skin-ww .mosaic{display:grid;grid-template-columns:5fr 4fr 3fr;gap:28px clamp(16px,2vw,24px)}
+.skin-ww .mosaic figure{margin:0;display:flex;flex-direction:column}
+.skin-ww .mosaic img{width:100%;object-fit:cover;border-radius:var(--radius);background:#e3e8ec}
+.skin-ww .mosaic figcaption{font:600 15px/1.3 var(--sans);color:var(--ink);margin-top:12px}
+.skin-ww .m1{grid-row:1/3}
+.skin-ww .m1 img{flex:1 1 auto;height:0;min-height:0}
+.skin-ww .m2{grid-column:2/4}
+.skin-ww .m2 img{height:300px;object-position:50% 55%}
+.skin-ww .m3 img,.skin-ww .m4 img{height:340px}
+
+/* où + contact : carte topo à gauche */
+.skin-ww .where{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.skin-ww .map{margin:0}
+.skin-ww .map .frame{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#eef0ee}
+.skin-ww .map img{display:block;width:100%;height:auto}
+.skin-ww .pin{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,calc(-100% + 9px));pointer-events:none}
+.skin-ww .pin b{background:var(--ink);color:#fff;font:700 13px/1 var(--sans);letter-spacing:.08em;padding:8px 11px;border-radius:6px;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.skin-ww .pin i{width:18px;height:18px;border-radius:50%;background:var(--cy);border:3px solid var(--ink);margin-top:5px;box-shadow:0 0 0 7px rgba(62,188,246,.32)}
+.skin-ww .where .lead{margin:0 0 26px;text-wrap:balance}
+.skin-ww .contact{margin-top:44px;padding-top:34px;border-top:1px solid var(--line)}
+.skin-ww .contact h3{font:800 1.75rem/1.05 var(--serif);margin:0 0 12px}
+.skin-ww .contact p{color:var(--muted);margin:0 0 6px;max-width:44ch}
+.skin-ww .contact .tel{display:inline-block;font:800 clamp(1.8rem,2.6vw,2.3rem)/1 var(--serif);color:var(--ink);text-decoration:none;letter-spacing:.015em;margin:14px 0 22px}
+
+/* page ski-service : « зачем » en deux colonnes de texte, appel final centré verticalement */
+.skin-ww .why3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);list-style:none;margin:0;padding:0;max-width:980px}
+.skin-ww .why3 li{border-top:2px solid var(--ink);padding-top:20px}
+.skin-ww .why3 h3{margin:0}
+.skin-ww .why3 p{color:var(--muted);margin:10px 0 0;font-size:16.5px}
+.skin-ww .svc-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
+.skin-ww .svc-cta h2{max-width:24ch;margin:0}
+.skin-ww .back{margin:22px 0 0}
+
+/* pied de page : la marque, le contact, les crédits sur une ligne */
+.skin-ww .site-footer{background:var(--ink);padding:72px 0 28px}
+.skin-ww .fgrid{grid-template-columns:1fr}
+.skin-ww .site-footer h3{color:var(--cy);font:700 12px/1 var(--sans);letter-spacing:.22em}
+.skin-ww .site-footer p{max-width:none}
+.skin-ww .site-footer .ftel{white-space:nowrap}
+.skin-ww .contact-list svg{color:var(--cy)}
+.skin-ww .credits{font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.5);max-width:none;margin:0}
+.skin-ww .credits a{color:rgba(255,255,255,.7);text-decoration:none}
+.skin-ww .credits a:hover{text-decoration:underline}
+.skin-ww .fbottom{flex-direction:column;align-items:flex-start;gap:8px}
+.skin-ww .site-footer .credits{max-width:none}
+.skin-ww .sticky-book .price{font:800 1.12rem/1.1 var(--serif);color:#fff}
+.skin-ww .sticky-book .price small{display:block;font:500 12.5px/1.3 var(--sans);color:rgba(255,255,255,.7);margin-top:3px}
+
+/* bandeau « aperçu » : jamais par-dessus une photo → en bas de page, statique */
+.skin-ww .preview-bar{position:static;left:auto;bottom:auto;border-radius:0;max-width:none;text-align:center;background:#070d13;color:rgba(255,255,255,.78);padding:14px 18px;backdrop-filter:none;-webkit-backdrop-filter:none}
+
+@media (max-width:980px){
+  .skin-ww .ptab{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:900px){
+  .skin-ww .hero.hx{display:flex;flex-direction:column-reverse;min-height:0}
+  .skin-ww .hx-photo{height:42svh;min-height:300px}
+  .skin-ww .hx-text{padding:30px var(--gut) 52px}
+  .skin-ww .duo,.skin-ww .where{grid-template-columns:1fr}
+  .skin-ww .why3{grid-template-columns:1fr}
+  .skin-ww #price .duo{grid-template-columns:minmax(0,1fr);row-gap:64px}
+}
+@media (max-width:760px){
+  .skin-ww .section{padding:64px 0}
+  .skin-ww .head2{margin-bottom:30px}
+  .skin-ww .hx-text .btn-row,.skin-ww .contact .btn-row,.skin-ww .svc-cta .btn-row{display:grid;grid-template-columns:1fr;gap:10px;width:100%}
+  .skin-ww .hx-text .btn-row .btn,.skin-ww .contact .btn-row .btn,.skin-ww .svc-cta .btn-row .btn{width:100%}
+  .skin-ww .where>.reveal>.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .skin-ww .where>.reveal>.btn-row .btn{width:100%;padding:0 12px}
+  .skin-ww .svc-cta>div.reveal{flex:1 1 100%}
+  .skin-ww .plines dd{font-size:2.05rem}
+  .skin-ww .mosaic{grid-template-columns:1fr 1fr;gap:22px 12px}
+  .skin-ww .m1,.skin-ww .m2{grid-column:1/3;grid-row:auto}
+  .skin-ww .m1 img{flex:none;height:auto;aspect-ratio:4/5}
+  .skin-ww .m2 img{height:auto;aspect-ratio:16/10}
+  .skin-ww .m3 img,.skin-ww .m4 img{height:auto;aspect-ratio:3/4}
+  body.skin-ww{padding-bottom:0}
+  .skin-ww .preview-bar{padding:14px 16px 90px}
+}
